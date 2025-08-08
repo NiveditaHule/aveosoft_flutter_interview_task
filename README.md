@@ -7,6 +7,7 @@ Project skeleton for Aveosoft Flutter Developer candidates to build on.
 This project is built with the version of flutter 3.29.3.
 
 This project runs on both iOS and Android. When you run the app, you will see a home page with a bottom tab bar. There will be 3 tabs, Transactions, Payees and Pending Payments.
+in the screenshots  folder app screenshots 
 
 ## Note on current project structure
 
