@@ -1,0 +1,22 @@
+# C/C++ build system timings
+create_cxx_tasks
+  create-initial-cxx-model
+    [gap of 13ms]
+    create-ARMEABI_V7A-model 10ms
+    create-X86-model 11ms
+    [gap of 18ms]
+    create-ARM64_V8A-model 10ms
+    [gap of 48ms]
+  create-initial-cxx-model completed in 113ms
+create_cxx_tasks completed in 123ms
+
+# C/C++ build system timings
+create_cxx_tasks
+  create-initial-cxx-model
+    create-module-model 10ms
+    [gap of 85ms]
+    create-ARMEABI_V7A-model 10ms
+    [gap of 17ms]
+  create-initial-cxx-model completed in 122ms
+create_cxx_tasks completed in 128ms
+

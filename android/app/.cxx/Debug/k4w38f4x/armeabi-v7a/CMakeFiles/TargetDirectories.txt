@@ -1,0 +1,2 @@
+/Users/aveosoft/Documents/projects/aveosoft_flutter_interview_task/android/app/.cxx/Debug/k4w38f4x/armeabi-v7a/CMakeFiles/edit_cache.dir
+/Users/aveosoft/Documents/projects/aveosoft_flutter_interview_task/android/app/.cxx/Debug/k4w38f4x/armeabi-v7a/CMakeFiles/rebuild_cache.dir

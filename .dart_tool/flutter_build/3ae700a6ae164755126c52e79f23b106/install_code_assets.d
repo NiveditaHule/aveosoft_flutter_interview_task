@@ -1,0 +1,1 @@
+ C:\\projects\\aveosoft_flutter_interview_task\\.dart_tool\\flutter_build\\3ae700a6ae164755126c52e79f23b106\\native_assets.json: 
